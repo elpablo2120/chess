@@ -6,21 +6,19 @@ class Board:
         self.setup_pieces()
 
     def setup_pieces(self):
-        # Black king
-        black_king = King("black", 0, 4)
-        self.board[0][4] = black_king
+        back_rank = [Rook, Knight, Bishop, Queen, King, Bishop, Knight, Rook]
 
-        # Black Queen
-        black_queen = Queen("black", 0, 3)
-        self.board[0][3] = black_queen
+        # Black pieces
+        for col, piece_class in enumerate(back_rank):
+            self.board[0][col] = piece_class("black", 0, col)
+        for col in range(8):
+            self.board[1][col] = Pawn("black", 1, col)
 
-        # White king
-        white_king = King("white", 7, 4)
-        self.board[7][4] = white_king
-
-        # White Queen
-        white_queen = Queen("white", 0, 3)
-        self.board[7][3] = white_queen
+        # White pieces
+        for col, piece_class in enumerate(back_rank):
+            self.board[7][col] = piece_class("white", 7, col)
+        for col in range(8):
+            self.board[6][col] = Pawn("white", 6, col)
 
     def print_board(self):
         for row in self.board:

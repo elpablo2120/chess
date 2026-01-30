@@ -17,4 +17,22 @@ class Queen(Piece):
         super().__init__(color, row, column)
         self.name = "Q"
 
-class
+class Bishop(Piece):
+    def __init__(self, color, row, column):
+        super().__init__(color, row, column)
+        self.name = "B"
+
+class Knight(Piece):
+    def __init__(self, color, row, column):
+        super().__init__(color, row, column)
+        self.name = "Kn"
+
+class Rook(Piece):
+    def __init__(self, color, row, column):
+        super().__init__(color, row, column)
+        self.name = "R"
+
+class Pawn(Piece):
+    def __init__(self, color, row, column):
+        super().__init__(color, row, column)
+        self.name = "P"
