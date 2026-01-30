@@ -16,3 +16,5 @@ class Queen(Piece):
     def __init__(self, color, row, column):
         super().__init__(color, row, column)
         self.name = "Q"
+
+class
