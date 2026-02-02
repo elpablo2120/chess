@@ -1,4 +1,3 @@
-from pieces import *
 from engine import *
 #    A   B   C   D   E   F   G   H
 # 1 [], [], [], [K], [], [], [], []
@@ -11,8 +10,6 @@ from engine import *
 # 8 [], [], [], [], [], [], [], []
 
 board = Board()
+piece = board.get_piece(0, 0)
+board.move(piece, 0, 0)
 board.print_board()
-
-
-
-

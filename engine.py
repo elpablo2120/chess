@@ -23,3 +23,15 @@ class Board:
     def print_board(self):
         for row in self.board:
             print(row)
+
+    def get_piece(self, row, col):
+        return self.board[row][col]
+
+    def move(self, piece, to_row, to_col):
+        from_row, from_col = piece.row, piece.column
+
+        self.board[to_row][to_col] = piece
+        self.board[from_row][from_col] = None
+
+        piece.row = to_row
+        piece.column = to_col
